@@ -2,7 +2,13 @@ import jwt from 'jsonwebtoken';
 
 export const protect = (req, res, next) => {
   let token;
-  if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
+  
+  // Check cookie first
+  if (req.cookies && req.cookies.token) {
+    token = req.cookies.token;
+  } 
+  // Fallback to Authorization header
+  else if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
     token = req.headers.authorization.split(' ')[1];
   }
 

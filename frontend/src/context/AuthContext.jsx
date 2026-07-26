@@ -21,7 +21,12 @@ export const AuthProvider = ({ children }) => {
     setUser(newUser);
   };
 
-  const logout = () => {
+  const logout = async () => {
+    try {
+      await fetch(`${API_URL}/auth/logout`, { method: 'POST' });
+    } catch (err) {
+      console.error('Logout error:', err);
+    }
     localStorage.removeItem('token');
     localStorage.removeItem('user');
     setToken(null);
@@ -75,3 +80,12 @@ export const AuthProvider = ({ children }) => {
 
 export const useAuth = () => useContext(AuthContext);
 export const API_URL = 'http://localhost:5000/api';
+
+// Intercept standard window.fetch to automatically include credentials (cookies) for all API requests
+const originalFetch = window.fetch;
+window.fetch = async (url, options = {}) => {
+  if (typeof url === 'string' && url.startsWith(API_URL)) {
+    options.credentials = 'include';
+  }
+  return originalFetch(url, options);
+};

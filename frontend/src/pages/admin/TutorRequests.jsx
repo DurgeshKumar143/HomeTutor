@@ -148,7 +148,7 @@ const TutorRequests = () => {
                             <td>{req.studentName}</td>
                             <td>{req.subject}</td>
                             <td>{req.preferredTime}</td>
-                            <td>${req.rateOffered}/hr</td>
+                            <td>₹{req.rateOffered}/hr</td>
                             <td>
                               <span className={`badge bg-${req.status === 'assigned' ? 'success' : 'warning'}`}>
                                 {req.status.toUpperCase()}

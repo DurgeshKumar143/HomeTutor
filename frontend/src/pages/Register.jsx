@@ -76,21 +76,21 @@ const Register = () => {
         <div className="col-lg-10">
           <div className="card glass-card p-0 shadow-2xl border-0 overflow-hidden rounded-4">
             <div className="row g-0">
-              
+
               {/* Left Column: Visual branding banner */}
               <div className="col-lg-4 bg-gradient-custom d-none d-lg-flex flex-column justify-content-between p-5 text-white position-relative">
                 <div className="position-absolute top-0 start-0 w-100 h-100" style={{ background: 'radial-gradient(circle at 20% 30%, rgba(255,255,255,0.1) 0%, transparent 70%)' }}></div>
-                
+
                 <div className="position-relative z-2">
                   <Link className="d-flex align-items-center gap-3 text-white text-decoration-none mb-5" to="/">
                     <img src="/logo.png" alt="HomeTutor Logo" style={{ height: '55px', borderRadius: '12px', boxShadow: '0 8px 20px rgba(0,0,0,0.2)' }} />
                     <h4 className="fw-bold mb-0">HomeTutor</h4>
                   </Link>
-                  
+
                   <h2 className="display-6 fw-bold mb-3 mt-4">Join Our Community Today.</h2>
                   <p className="text-white-50 fs-6">Whether you are a student searching for academic focus or a verified home tutor offering instruction, create your profile in minutes.</p>
                 </div>
-                
+
                 <div className="position-relative z-2 mt-5">
                   <div className="d-flex align-items-center gap-2 mb-2 text-white-50">
                     <i className="bi bi-circle-fill" style={{ fontSize: '6px' }}></i>
@@ -223,7 +223,7 @@ const Register = () => {
                           <input
                             type="text"
                             className="form-control glass-input"
-                            placeholder="e.g. 456 Elm St, New York"
+                            placeholder="e.g. 45-B Saket, New Delhi"
                             value={address}
                             onChange={(e) => setAddress(e.target.value)}
                           />
@@ -252,7 +252,7 @@ const Register = () => {
                           <input
                             type="text"
                             className="form-control glass-input"
-                            placeholder="e.g. Seattle, California"
+                            placeholder="e.g. Delhi, Mumbai, Bangalore"
                             value={location}
                             onChange={(e) => setLocation(e.target.value)}
                           />
@@ -268,23 +268,23 @@ const Register = () => {
                           />
                         </div>
                         <div className="col-md-6">
-                          <label className="form-label text-white-50 small fw-semibold">Rate per hour ($)</label>
+                          <label className="form-label text-white-50 small fw-semibold">Rate per hour (₹)</label>
                           <input
                             type="number"
                             className="form-control glass-input"
-                            placeholder="e.g. 35"
+                            placeholder="e.g. 500"
                             value={rate}
                             onChange={(e) => setRate(Number(e.target.value))}
                           />
                         </div>
                         <div className="col-md-6">
-                          <label className="form-label text-white-50 small fw-semibold">Availability</label>
+                          <label className="form-label   text-white-50 small fw-semibold">Availability</label>
                           <select
                             className="form-select glass-input"
                             value={availability}
                             onChange={(e) => setAvailability(e.target.value)}
                           >
-                            <option value="Evenings">Evenings</option>
+                            <option value="Evenings ">Evenings</option>
                             <option value="Weekends">Weekends</option>
                             <option value="Mornings">Mornings</option>
                             <option value="Flexible">Flexible</option>

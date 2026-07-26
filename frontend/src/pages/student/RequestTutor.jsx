@@ -137,11 +137,11 @@ const RequestTutor = () => {
                 </div>
 
                 <div className="mb-4">
-                  <label className="form-label text-white-50 small fw-semibold">Hourly Rate Offered ($)</label>
+                  <label className="form-label text-white-50 small fw-semibold">Hourly Rate Offered (₹)</label>
                   <input
                     type="number"
                     className="form-control glass-input"
-                    placeholder="e.g. 25"
+                    placeholder="e.g. 500"
                     value={rateOffered}
                     onChange={(e) => setRateOffered(e.target.value)}
                     required

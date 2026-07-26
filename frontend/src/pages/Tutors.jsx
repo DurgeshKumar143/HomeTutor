@@ -140,7 +140,7 @@ const Tutors = () => {
                             
                             <div className="d-flex justify-content-between align-items-center pt-3 border-top mt-auto">
                               <div>
-                                <span className="fs-4 fw-bold text-primary">${tutor.rate}</span>
+                                <span className="fs-4 fw-bold text-primary">₹{tutor.rate}</span>
                                 <span className="text-muted small">/hour</span>
                               </div>
                               <div className="text-warning fw-semibold mb-2">⭐ {tutor.rating.toFixed(1)}</div>

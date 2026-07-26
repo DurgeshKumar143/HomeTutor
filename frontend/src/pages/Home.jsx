@@ -90,7 +90,7 @@ const Home = () => {
                 <input
                   type="text"
                   className="form-control"
-                  placeholder="e.g., Downtown, California, Seattle"
+                  placeholder="e.g. Delhi, Mumbai, Bangalore"
                   value={location}
                   onChange={(e) => setLocation(e.target.value)}
                 />
@@ -165,7 +165,7 @@ const Home = () => {
                         <div className="badge bg-light text-dark border mb-3">{tutor.qualification}</div>
                         <p className="card-text mb-4 text-secondary small text-truncate" style={{ maxWidth: '100%' }}>{tutor.bio || 'Professional and highly experienced home tutor.'}</p>
                         <div className="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
-                          <span className="fw-bold text-primary">${tutor.rate}/hr</span>
+                          <span className="fw-bold text-primary">₹{tutor.rate}/hr</span>
                           <span className="text-warning fw-semibold">⭐ {tutor.rating.toFixed(1)}</span>
                         </div>
                       </div>

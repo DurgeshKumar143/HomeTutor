@@ -137,7 +137,7 @@ const StudentDashboard = () => {
                             <td>{idx + 1}</td>
                             <td>{req.subject}</td>
                             <td>{req.preferredTime}</td>
-                            <td>${req.rateOffered}/hr</td>
+                            <td>₹{req.rateOffered}/hr</td>
                             <td>
                               <span className={`badge bg-${req.status === 'assigned' ? 'success' : req.status === 'pending' ? 'warning' : 'danger'}`}>
                                 {req.status.toUpperCase()}

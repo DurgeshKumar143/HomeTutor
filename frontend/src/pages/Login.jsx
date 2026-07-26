@@ -78,7 +78,7 @@ const Login = () => {
               </div>
               <div className="d-flex align-items-center gap-3">
                 <div className="bg-white bg-opacity-20 rounded-circle p-2 d-flex align-items-center justify-content-center" style={{ width: '40px', height: '40px' }}>
-                  <i className="bi bi-currency-dollar text-white fs-5"></i>
+                  <i className="bi bi-currency-rupee text-white fs-5"></i>
                 </div>
                 <span className="small fw-medium">Affordable Hourly Student Rates</span>
               </div>

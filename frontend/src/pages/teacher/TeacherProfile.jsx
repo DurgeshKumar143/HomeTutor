@@ -186,7 +186,7 @@ const TeacherProfile = () => {
                     />
                   </div>
                   <div class="col-md-6">
-                    <label class="form-label text-white-50 small fw-semibold">Rate per hour ($)</label>
+                    <label class="form-label text-white-50 small fw-semibold">Rate per hour (₹)</label>
                     <input
                       type="number"
                       class="form-control glass-input"
